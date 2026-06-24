@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "391496244133",
+    "project_id": "gamestore-53f1a",
+    "storage_bucket": "gamestore-53f1a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:391496244133:android:7268b989a946f354d2664c",
+        "android_client_info": {
+          "package_name": "com.example.gamestore"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "391496244133-303gr86o9i0qpltgu2a47t4fcdd7qqg9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFKoNNP13ZUAlbq4Lcql0oav4fCshvx2g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "391496244133-303gr86o9i0qpltgu2a47t4fcdd7qqg9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
